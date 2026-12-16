@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Sagar Singh — Software Developer</title>
+  <desc id="desc">A dark navy gradient banner with cyan and indigo circuit patterns, a sculpted ribbon S monogram, and the words Software Engineering, Applied AI and Data Analytics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060D1B"/><stop offset=".55" stop-color="#101B32"/><stop offset="1" stop-color="#151C49"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#2DD4BF"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#6366F1" stop-opacity=".26"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7284AF" stroke-opacity=".10"/></pattern>
+  </defs>
+  <rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#grid)"/>
+  <ellipse cx="994" cy="144" rx="275" ry="180" fill="url(#light)"/>
+  <path d="M20 1H1180Q1199 1 1199 20V320Q1199 339 1180 339H20Q1 339 1 320V20Q1 1 20 1Z" fill="none" stroke="#3B4B79" stroke-opacity=".8"/>
+  <g fill="none" stroke="#7DD3FC" stroke-opacity=".25" stroke-width="1.5">
+    <path d="M760 42h90l24 24h200l48-48h45M780 290h80l40-40h180l60 60h35M827 12v71l-24 24v132l-30 30v60M1120 25v63l-28 28v118l26 26v64"/>
+    <circle cx="760" cy="42" r="4"/><circle cx="780" cy="290" r="4"/><circle cx="1120" cy="25" r="4"/>
+    <circle cx="990" cy="170" r="115"/><circle cx="990" cy="170" r="94" stroke-dasharray="3 9"/>
+  </g>
+  <g transform="translate(990 170)">
+    <circle r="102" fill="#0B1529" stroke="#5C709F" stroke-opacity=".6" />
+    <circle r="94" fill="none" stroke="#A5B4FC" stroke-opacity=".12"/>
+    <path d="M64-57C39-83-17-88-48-61C-79-34-64-7-18 10L7 19C21 24 28 32 20 41C7 56-26 51-46 31L-67 56C-36 86 23 90 55 60C88 29 70 0 24-16L-2-25C-23-32-34-40-23-51C-10-65 23-59 43-37Z" fill="url(#accent)" transform="skewX(-8)"/>
+    <path d="M64-57C39-83-17-88-48-61C-64-47-67-32-58-19C-48-41-12-57 13-55C25-54 35-48 43-37Z" fill="#E0E7FF" opacity=".40" transform="skewX(-8)"/>
+    <path d="M-67 56C-36 86 23 90 55 60C70 46 76 30 70 17C66 45 15 69-46 31Z" fill="#0B1529" opacity=".20" transform="skewX(-8)"/>
+    <path d="M-33-100A105 105 0 0 1 58-88" fill="none" stroke="#818CF8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M32 100A105 105 0 0 1-58 88" fill="none" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="62" y="53" width="5" height="30" rx="2.5" fill="#5EEAD4"/>
+    <text x="82" y="76" font-size="18" font-weight="600" letter-spacing="4" fill="#A5B4FC">CONNECTWITHSAGAR</text>
+    <text x="60" y="151" font-size="66" font-weight="700" fill="#F8FAFC" letter-spacing="-1.5">Sagar Singh</text>
+    <text x="64" y="202" font-size="29" font-weight="500" fill="#DCE5FF">Software Developer</text>
+    <text x="64" y="240" font-size="21" fill="#AABAD6">Applied AI  /  Backend Engineering  /  Data Analytics</text>
+    <rect x="64" y="276" width="180" height="4" rx="2" fill="url(#accent)"/>
+  </g>
+</svg>
