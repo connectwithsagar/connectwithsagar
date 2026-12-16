@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
   <title id="title">Sagar Singh — Software Developer</title>
-  <desc id="desc">A dark navy gradient banner with cyan and indigo circuit patterns, a geometric S monogram, and the words Software Engineering, Applied AI and Data Analytics.</desc>
+  <desc id="desc">A dark navy gradient banner with cyan and indigo circuit patterns, a sculpted ribbon S monogram, and the words Software Engineering, Applied AI and Data Analytics.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060D1B"/><stop offset=".55" stop-color="#101B32"/><stop offset="1" stop-color="#151C49"/></linearGradient>
     <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#2DD4BF"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
@@ -17,9 +17,13 @@
     <circle cx="990" cy="170" r="115"/><circle cx="990" cy="170" r="94" stroke-dasharray="3 9"/>
   </g>
   <g transform="translate(990 170)">
-    <path d="M0-103 89-52 89 52 0 103-89 52-89-52Z" fill="#0A132A" stroke="url(#accent)" stroke-width="2"/>
-    <path d="M48-55H-18L-55-19-18 18H22L48 44 23 68H-46" fill="none" stroke="url(#accent)" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M44-79H-34L-73-40M73 40 34 79H-44" fill="none" stroke="#53678E" stroke-width="2" stroke-linecap="round"/>
+    <circle r="102" fill="#0B1529" stroke="#5C709F" stroke-opacity=".6" />
+    <circle r="94" fill="none" stroke="#A5B4FC" stroke-opacity=".12"/>
+    <path d="M64-57C39-83-17-88-48-61C-79-34-64-7-18 10L7 19C21 24 28 32 20 41C7 56-26 51-46 31L-67 56C-36 86 23 90 55 60C88 29 70 0 24-16L-2-25C-23-32-34-40-23-51C-10-65 23-59 43-37Z" fill="url(#accent)" transform="skewX(-8)"/>
+    <path d="M64-57C39-83-17-88-48-61C-64-47-67-32-58-19C-48-41-12-57 13-55C25-54 35-48 43-37Z" fill="#E0E7FF" opacity=".40" transform="skewX(-8)"/>
+    <path d="M-67 56C-36 86 23 90 55 60C70 46 76 30 70 17C66 45 15 69-46 31Z" fill="#0B1529" opacity=".20" transform="skewX(-8)"/>
+    <path d="M-33-100A105 105 0 0 1 58-88" fill="none" stroke="#818CF8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M32 100A105 105 0 0 1-58 88" fill="none" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round"/>
   </g>
   <g font-family="Arial, Helvetica, sans-serif">
     <rect x="62" y="53" width="5" height="30" rx="2.5" fill="#5EEAD4"/>
