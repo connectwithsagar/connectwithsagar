@@ -1,91 +1,77 @@
-# Hey there, I'm Sagar Singh <img src="https://raw.githubusercontent.com/debdutgoswami/debdutgoswami/master/assets/gifs/Hi.gif" width="30px">
-<br>
+<p align="center">
+  <img src="assets/profile-banner.svg" width="100%" alt="Sagar Singh — Software Developer | Applied AI, Backend Engineering and Data Analytics" />
+</p>
 
-![](https://komarev.com/ghpvc/?username=connectwithsagar&color=blue)<br>
+<p align="center">
+  <a href="https://www.linkedin.com/in/connectwithsagar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://leetcode.com/u/connectwithsagar/"><img src="https://img.shields.io/badge/LeetCode-Profile-F0A020?style=flat-square&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode profile" /></a>
+  <a href="https://github.com/connectwithsagar?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-242938?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Browse repositories" /></a>
+</p>
 
-<div align="center">
-  <img height="200" src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" />
-</div>
+## About me
 
-###  💫  Insanely Passionate and Ambitious Programmer 🚀<br>
+I'm Sagar Singh, a software developer interested in building practical applications with AI, backend systems and data analytics. My projects span context-aware assistants, environmental monitoring, Android development and business intelligence.
 
-- 👨‍🏭 Currently "enduring" my journey through **B.Tech in Computer Science** at Lovely Professional University.</b> <br>
-- 🏫 "Mastering" the mystical arts of **Data Structures and Algorithms** while trying not to pull my hair out over **Java**.</b> <br>
-- 🙌 "Humbly seeking" opportunities to collaborate on **Data Science** projects because who doesn't enjoy playing with data?</b> <br>
-- 🤔 Desperately in need of "guidance" in **Backend Development** because apparently, it's more complicated than rocket science.</b><br>
-- 🥅 Future goals include "world domination through open source contributions" and "unlocking the secrets of DSA & Software Development" (if I survive this semester).</b> <br>
+I'm currently improving my projects with a focus on reliable APIs, secure data handling, clean architecture and reproducible results.
 
+## Selected projects
 
-### 🕵 Social Media Handles!<br>
+| Project | What it explores | Technologies |
+| --- | --- | --- |
+| [**AetherGrid**](https://github.com/connectwithsagar/Pollution-Management-System) | Urban pollution monitoring, forecasting and spatial hotspot detection. | React, TypeScript, Python, Leaflet |
+| [**Context-Adaptive LLM**](https://github.com/connectwithsagar/Multi-User_Context-Adaptive_LLM_System) | Conversational AI with per-user memory and context-aware responses. | Python, Gemini, Gradio, MongoDB |
+| [**ContextRetail AI**](https://github.com/connectwithsagar/GT_Hackathon) | Retail recommendations informed by customer context and weather. | Python, Groq, Gradio, MongoDB |
+| [**Task Manager**](https://github.com/connectwithsagar/TaskManager) | REST API for task management and relational data persistence. | Java, Spring Boot, MySQL |
+| [**Smart Study Companion**](https://github.com/connectwithsagar/Smart-Study) | Android learning assistant concept for note scanning, summaries and quizzes. | Kotlin, Android, ML Kit |
+| [**Healthcare Analytics**](https://github.com/connectwithsagar/powerbi-analytics-project) | Dashboard for admissions, billing patterns and patient demographics. | Power BI, DAX, Power Query |
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/connectwithsagar/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
+### Research & experiments
+
+- [Chatbot Context Optimization](https://github.com/connectwithsagar/chatbot-context-opt) — experiments on selecting conversational context and measuring token efficiency.
+- [Weather Analysis](https://github.com/connectwithsagar/Weather-Analysis) — exploratory analysis and visualization of historical weather datasets.
+
+## Technical toolkit
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-202B43?style=flat-square&logo=python&logoColor=FFD43B)
+![Java](https://img.shields.io/badge/Java-202B43?style=flat-square&logo=openjdk&logoColor=F89820)
+![Kotlin](https://img.shields.io/badge/Kotlin-202B43?style=flat-square&logo=kotlin&logoColor=B8A1FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-202B43?style=flat-square&logo=typescript&logoColor=79B5FF)
+![SQL](https://img.shields.io/badge/SQL-202B43?style=flat-square&logo=postgresql&logoColor=A5C7E9)
+![R](https://img.shields.io/badge/R-202B43?style=flat-square&logo=r&logoColor=75AADB)
+
+**AI, data & visualization**
+
+![Gemini](https://img.shields.io/badge/Gemini-202B43?style=flat-square&logo=googlegemini&logoColor=A5B4FC)
+![NumPy](https://img.shields.io/badge/NumPy-202B43?style=flat-square&logo=numpy&logoColor=7DD3FC)
+![pandas](https://img.shields.io/badge/pandas-202B43?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-202B43?style=flat-square&logo=scikitlearn&logoColor=F5A54D)
+![Power BI](https://img.shields.io/badge/Power%20BI-202B43?style=flat-square&logo=powerbi&logoColor=F2C811)
+
+**Applications & databases**
+
+![React](https://img.shields.io/badge/React-202B43?style=flat-square&logo=react&logoColor=61DAFB)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-202B43?style=flat-square&logo=springboot&logoColor=80CE61)
+![Android](https://img.shields.io/badge/Android-202B43?style=flat-square&logo=android&logoColor=3DDC84)
+![MongoDB](https://img.shields.io/badge/MongoDB-202B43?style=flat-square&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-202B43?style=flat-square&logo=mysql&logoColor=79B5FF)
+![Firebase](https://img.shields.io/badge/Firebase-202B43?style=flat-square&logo=firebase&logoColor=FFCA28)
+![Git](https://img.shields.io/badge/Git-202B43?style=flat-square&logo=git&logoColor=F05032)
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/connectwithsagar">
+    <img src="https://github-readme-stats.vercel.app/api?username=connectwithsagar&amp;show_icons=true&amp;hide_border=true&amp;bg_color=101B32&amp;title_color=A5B4FC&amp;text_color=DCE5FF&amp;icon_color=5EEAD4" alt="GitHub contribution statistics" width="440" />
   </a>
-  <a href="https://leetcode.com/u/connectwithsagar/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LeetCode&logo=leetcode&label=&color=FFA116&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="leetcode logo"  />
-  </a>
-  
-</div>
-<br>
+</p>
 
-### Languages: 
-<div align="left">
-  <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black&style=for-the-badge" height="35" alt="c logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white&style=for-the-badge" height="35" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" height="35" alt="python logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white&style=for-the-badge" height="35" alt="r logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge" height="35" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge" height="35" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge" height="35" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge" height="35" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge" height="35" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" height="35" alt="git logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" height="35" alt="github logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Google Cloud-4285F4?logo=googlecloud&logoColor=white&style=for-the-badge" height="35" alt="googlecloud logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge" height="35" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/PyCharm-000000?logo=pycharm&logoColor=white&style=for-the-badge" height="35" alt="pycharm logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/RStudio-75AADB?logo=rstudio&logoColor=black&style=for-the-badge" height="35" alt="rstudio logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Visual Studio Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge" height="35" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white&style=for-the-badge" height="35" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/GNU Bash-4EAA25?logo=gnubash&logoColor=white&style=for-the-badge" height="35" alt="bash logo"  />
-</div>
-<br>
+[View contribution history and repositories](https://github.com/connectwithsagar)
 
+---
 
-
-
-
-
-
-### 📊 GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api?username=connectwithsagar&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=connectwithsagar&theme=nightowl&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=connectwithsagar&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true&layout=compact)<br/>
-![](https://github-contributor-stats.vercel.app/api?username=connectwithsagar&limit=5&theme=radical&combine_all_yearly_contributions=true)<br/>
-
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=connectwithsagartheme=darkhub&no-frame=false&no-bg=false&margin-w=4)
-
-## Contribution Graph
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=connectwithsagar&radius=16&theme=redical&area=true&order=5" height="300" alt="activity-graph graph" style="max-width: 100%;">
+<p align="center">
+  <strong>Interested in collaborating on software, AI or data projects?</strong><br />
+  <a href="https://www.linkedin.com/in/connectwithsagar/">Let's connect on LinkedIn.</a>
+</p>
